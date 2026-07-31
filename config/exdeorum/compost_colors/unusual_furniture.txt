@@ -1,0 +1,13 @@
+// Compost colors for unusual_furniture. You may add your own colors, change existing ones, or remove colors that aren't needed.
+big_cattail, #9a7d3e
+discord, #4a6ce1
+mushroom_patch, #dda184
+pebble_bag, #d2b297
+poster, #ffffff
+scum_plant, #5cb925
+scum_plant_2, #46a01c
+small_cattail, #728a2d
+tropical_plant, #bbb279
+wall_mushroom_patch, #dda184
+wall_tropical_plant, #bbb279
+water_plants, #b9b179

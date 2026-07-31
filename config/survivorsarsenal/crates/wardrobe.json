@@ -1,0 +1,59 @@
+{
+  "_info": "=== Survivor's Arsenal Crate Configuration ===",
+  "_description": "Edit this file to customize loot.",
+  "_min_max_info": "min_items and max_items define how many items the crate generates.",
+  "_chance_info": "chance is percentage (0-100). Example: 50 = 50% chance.",
+  "_stack_info": "min and max define stack size for the item.",
+  "_nbt_info": "nbt is optional. Use Minecraft NBT format like /give command.",
+  "_nbt_example": "{GunCurrentAmmoCount:30,GunFireMode:\"AUTO\",HasBulletInBarrel:1b}",
+  "min_items": 5,
+  "max_items": 7,
+
+  "common": [
+    { "item": "minecraft:paper", "chance": 60, "min": 1, "max": 4 },
+    { "item": "minecraft:string", "chance": 55, "min": 1, "max": 4 },
+    { "item": "minecraft:book", "chance": 50, "min": 1, "max": 2 },
+    { "item": "minecraft:cobweb", "chance": 50, "min": 1, "max": 4 },
+    { "item": "minecraft:feather", "chance": 45, "min": 1, "max": 4 }
+  ],
+
+  "uncommon": [
+    { "item": "survivorsarsenal:duct_tape", "chance": 35, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:handle", "chance": 40, "min": 1, "max": 4 },
+    { "item": "survivorsarsenal:cloth", "chance": 40, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:cents", "chance": 40, "min": 1, "max": 4 },
+
+    { "item": "survivorsarsenal:repair_kit_i", "chance": 30, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "minecraft:bone", "chance": 35, "min": 1, "max": 3 },
+    { "item": "minecraft:slime_ball", "chance": 30, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:scissors_blue", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:glue", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ],
+
+  "rare": [
+    { "item": "survivorsarsenal:cooking_magazine", "chance": 20, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:survival_guide", "chance": 20, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:mechanics_magazine", "chance": 18, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:military_field_manual", "chance": 15, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:battery", "chance": 30, "min": 1, "max": 4 },
+    { "item": "survivorsarsenal:bandage", "chance": 30, "min": 1, "max": 4 },
+    { "item": "survivorsarsenal:medicine_pill", "chance": 25, "min": 1, "max": 3 },
+
+    { "item": "survivorsarsenal:money", "chance": 25, "min": 1, "max": 4 },
+
+    { "item": "survivorsarsenal:smartphone", "chance": 15, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:damaged_camera", "chance": 15, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:classic_watch", "chance": 15, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:repair_kit_ii", "chance": 18, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ],
+
+  "ultra_rare": [
+    { "item": "survivorsarsenal:smartphone", "chance": 5, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:classic_watch", "chance": 5, "min": 1, "max": 1 }
+  ]
+}

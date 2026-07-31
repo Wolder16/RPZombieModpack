@@ -1,0 +1,4 @@
+// Compost colors for firstaid. You may add your own colors, change existing ones, or remove colors that aren't needed.
+bandage, #ffffcf
+morphine, #ff8361
+plaster, #ffb979

@@ -1,0 +1,14 @@
+// Compost colors for simpleradio. You may add your own colors, change existing ones, or remove colors that aren't needed.
+copper_wire, #ea754d
+diamond_module, #78fff5
+gold_module, #fff45f
+insulator, #a07f4b
+iron_module, #dad2cf
+listener_module, #73767c
+netherite_module, #6c5b5b
+radio, #55545a
+receiving_module, #907daf
+speaker_module, #898c90
+spuddie_talkie, #ffae62
+transmitting_module, #84878c
+walkie_talkie, #ea734b

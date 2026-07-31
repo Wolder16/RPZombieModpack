@@ -1,0 +1,79 @@
+{
+  "_info": "=== Survivor's Arsenal Crate Configuration ===",
+  "_description": "Edit this file to customize loot.",
+  "_min_max_info": "min_items and max_items define how many items the crate generates.",
+  "_chance_info": "chance is percentage (0-100). Example: 50 = 50% chance.",
+  "_stack_info": "min and max define stack size for the item.",
+  "_nbt_info": "nbt is optional. Use Minecraft NBT format like /give command.",
+  "_nbt_example": "{GunCurrentAmmoCount:30,GunFireMode:\"AUTO\",HasBulletInBarrel:1b}",
+  "min_items": 2,
+  "max_items": 4,
+
+  "common": [
+    { "item": "minecraft:flint", "chance": 60, "min": 1, "max": 5 },
+    { "item": "minecraft:cobweb", "chance": 55, "min": 1, "max": 4 },
+    { "item": "minecraft:bone", "chance": 55, "min": 1, "max": 4 },
+    { "item": "minecraft:feather", "chance": 50, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:nail", "chance": 60, "min": 1, "max": 4 },
+    { "item": "minecraft:string", "chance": 55, "min": 1, "max": 4 },
+    { "item": "minecraft:gold_nugget", "chance": 45, "min": 1, "max": 4 },
+    { "item": "minecraft:iron_nugget", "chance": 60, "min": 1, "max": 8 },
+    { "item": "survivorsarsenal:planks", "chance": 60, "min": 1, "max": 7 },
+    { "item": "minecraft:leather", "chance": 50, "min": 1, "max": 4 },
+    { "item": "survivorsarsenal:cardboard", "chance": 55, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:scrap_nugget", "chance": 65, "min": 1, "max": 8 },
+    { "item": "minecraft:charcoal", "chance": 50, "min": 1, "max": 4 }
+  ],
+
+  "uncommon": [
+    { "item": "minecraft:quartz", "chance": 40, "min": 1, "max": 5 },
+    { "item": "minecraft:iron_ingot", "chance": 35, "min": 1, "max": 4 },
+    { "item": "survivorsarsenal:handle", "chance": 35, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:duct_pipe", "chance": 35, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:copper_wire", "chance": 35, "min": 1, "max": 4 },
+    { "item": "minecraft:copper_ingot", "chance": 40, "min": 1, "max": 6 },
+    { "item": "survivorsarsenal:rubber", "chance": 35, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:plastic", "chance": 35, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:cloth", "chance": 40, "min": 1, "max": 8 },
+    { "item": "survivorsarsenal:duct_tape", "chance": 30, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:wire", "chance": 35, "min": 1, "max": 6 },
+    { "item": "survivorsarsenal:thread", "chance": 40, "min": 1, "max": 8 },
+    { "item": "minecraft:slime_ball", "chance": 25, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:scrap_metal", "chance": 35, "min": 1, "max": 6 },
+    { "item": "survivorsarsenal:saw_blade", "chance": 20, "min": 1, "max": 1 }
+  ],
+
+  "rare": [
+    { "item": "minecraft:gold_ingot", "chance": 20, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:rope", "chance": 25, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:pliers", "chance": 18, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:scissors_blue", "chance": 18, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:flint_and_steel", "chance": 18, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:lead", "chance": 20, "min": 1, "max": 4 },
+    { "item": "survivorsarsenal:kitchen_knife", "chance": 15, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:screwdrive", "chance": 15, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:saw", "chance": 15, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:shears", "chance": 15, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:brush", "chance": 15, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:fishing_rod", "chance": 15, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:hammer", "chance": 18, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:battery", "chance": 20, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:antiseptic", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:gasoline_can", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:glue", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ],
+
+  "ultra_rare": [
+    { "item": "survivorsarsenal:hiking_backpack_red", "chance": 6, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:hiking_backpack_black", "chance": 6, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:hiking_backpack_blue", "chance": 6, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:hiking_backpack_light_brown", "chance": 6, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:backpack_small_blue", "chance": 8, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:backpack_small_black", "chance": 8, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:pipe_wrench", "chance": 5, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:pipe", "chance": 5, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:yellow_helmet", "chance": 5, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:crowbar", "chance": 5, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:chainsaw", "chance": 1, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ]
+}

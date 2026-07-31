@@ -1,0 +1,104 @@
+{
+  "_info": "=== Survivor's Arsenal Crate Configuration ===",
+  "_description": "Edit this file to customize loot.",
+  "_min_max_info": "min_items and max_items define how many items the crate generates.",
+  "_chance_info": "chance is percentage (0-100). Example: 50 = 50% chance.",
+  "_stack_info": "min and max define stack size for the item.",
+  "_nbt_info": "nbt is optional. Use Minecraft NBT format like /give command.",
+  "_nbt_example": "{GunCurrentAmmoCount:30,GunFireMode:\"AUTO\",HasBulletInBarrel:1b}",
+  "min_items": 3,
+  "max_items": 7,
+
+  "common": [
+    { "item": "survivorsarsenal:raw_coxinha", "chance": 50, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:raw_cheese_pastel", "chance": 50, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:rotten_pear", "chance": 45, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:rotten_pineapple", "chance": 45, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:rotten_orange", "chance": 45, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:rotten_mango", "chance": 45, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:rotten_coxinha", "chance": 45, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:rotten_peach", "chance": 45, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:rotten_burrito", "chance": 45, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:rotten_burger", "chance": 45, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:rotten_banana", "chance": 45, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:starfruit", "chance": 40, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:banana", "chance": 40, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:mango", "chance": 40, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:orange", "chance": 40, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:peach", "chance": 40, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:pear", "chance": 40, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:pineapple", "chance": 40, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:zombie_bacon", "chance": 40, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:water_bottle", "chance": 50, "min": 1, "max": 3 },
+    { "item": "minecraft:snowball", "chance": 40, "min": 1, "max": 3 },
+    { "item": "minecraft:ice", "chance": 40, "min": 1, "max": 3 },
+
+    { "item": "minecraft:rotten_flesh", "chance": 35, "min": 1, "max": 4 },
+
+    { "item": "survivorsarsenal:canned_beans_closed", "chance": 45, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:canned_beef_closed", "chance": 45, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:canned_carrots_closed", "chance": 45, "min": 1, "max": 3 },
+
+    { "item": "survivorsarsenal:cheese_bread", "chance": 45, "min": 1, "max": 4 },
+
+    { "item": "survivorsarsenal:coxinha_dough", "chance": 40, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:pastel_dough", "chance": 40, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:raw_wind_pastel", "chance": 40, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:raw_meat_pastel", "chance": 40, "min": 1, "max": 2 }
+  ],
+
+  "uncommon": [
+    { "item": "survivorsarsenal:canned_carrots_open", "chance": 35, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:canned_chili_open", "chance": 35, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:canned_corn_open", "chance": 35, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:canned_fruit_open", "chance": 35, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:pacoquita", "chance": 40, "min": 1, "max": 4 },
+
+    { "item": "survivorsarsenal:pizza", "chance": 30, "min": 1, "max": 3 },
+
+    { "item": "survivorsarsenal:burrito_veggie", "chance": 35, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:taco_veggie", "chance": 35, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:wind_pastel", "chance": 35, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:meat_pastel", "chance": 35, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:coxinha", "chance": 35, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:cheese_pastel", "chance": 35, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:cheese", "chance": 30, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:canned_fruit_closed", "chance": 35, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:canned_dog_food_closed", "chance": 35, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:canned_corn_closed", "chance": 35, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:canned_chili_closed", "chance": 35, "min": 1, "max": 3 },
+
+    { "item": "survivorsarsenal:taco_beef", "chance": 30, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:burrito_beef", "chance": 30, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:burger_beef", "chance": 30, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:burger_bean", "chance": 30, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:milk", "chance": 40, "min": 1, "max": 3 },
+
+    { "item": "survivorsarsenal:canned_beans_open", "chance": 35, "min": 1, "max": 1 }
+  ],
+
+  "rare": [
+    { "item": "survivorsarsenal:pizza_box", "chance": 15, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:vodka", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:beer", "chance": 15, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:whiskey", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:wine", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:energy_drink", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:monster", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ],
+
+  "ultra_rare": [
+    { "item": "survivorsarsenal:energy_drink", "chance": 5, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:monster", "chance": 5, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ]
+}

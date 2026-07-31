@@ -1,0 +1,7 @@
+{
+  "airdropsEnabled": true,
+  "airdropIntervalSeconds": 10800,
+  "airdropSpawnHeight": 192,
+  "radioControllerConsumed": true,
+  "radioControllerCraftable": false
+}

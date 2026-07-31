@@ -1,0 +1,98 @@
+{
+  "_info": "=== Survivor's Arsenal Crate Configuration ===",
+  "_description": "Edit this file to customize loot.",
+  "_min_max_info": "min_items and max_items define how many items the crate generates.",
+  "_chance_info": "chance is percentage (0-100). Example: 50 = 50% chance.",
+  "_stack_info": "min and max define stack size for the item.",
+  "_nbt_info": "nbt is optional. Use Minecraft NBT format like /give command.",
+  "_nbt_example": "{GunCurrentAmmoCount:30,GunFireMode:\"AUTO\",HasBulletInBarrel:1b}",
+  "min_items": 6,
+  "max_items": 8,
+
+  "common": [
+    { "item": "survivorsarsenal:mre", "chance": 60, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:armor_plate_i", "chance": 45, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:polyester_thread", "chance": 40, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:thread", "chance": 40, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:kevlar_thread", "chance": 40, "min": 1, "max": 3 },
+
+    { "item": "survivorsarsenal:polyester", "chance": 40, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:kevlar", "chance": 40, "min": 1, "max": 3 },
+
+    { "item": "survivorsarsenal:repair_kit_i", "chance": 35, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:baseball_bat", "chance": 30, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ],
+
+  "uncommon": [
+    { "item": "survivorsarsenal:adrenaline", "chance": 35, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:morphine", "chance": 35, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:medkit", "chance": 40, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:bandage_sterilized", "chance": 40, "min": 1, "max": 4 },
+
+    { "item": "survivorsarsenal:military_field_manual", "chance": 30, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:yellow_helmet", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "minecraft:iron_leggings", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:iron_chestplate", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:iron_helmet", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:iron_boots", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "minecraft:stone_sword", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:stone_axe", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:whiskey", "chance": 20, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:barbed_baseball_bat", "chance": 20, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:repair_kit_ii", "chance": 20, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ],
+
+  "rare": [
+    { "item": "survivorsarsenal:combat_knife", "chance": 18, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:gas_mask", "chance": 15, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:bulletproof_vest", "chance": 15, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:bulletproof_vest_police", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "minecraft:iron_sword", "chance": 18, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:diamond_boots", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:diamond_leggings", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:diamond_helmet", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "minecraft:diamond_chestplate", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "minecraft:iron_axe", "chance": 18, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:repair_kit_iii", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:first_aid_spray", "chance": 15, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:frag_grenade", "chance": 15, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:incendiary_grenade", "chance": 12, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:smoke_grenade", "chance": 15, "min": 1, "max": 3 },
+
+    { "item": "survivorsarsenal:metal_baseball_bat", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:iron_machete", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ],
+
+  "ultra_rare": [
+    { "item": "survivorsarsenal:br12_tactical_helmet", "chance": 6, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:bulletproof_vest_swat", "chance": 6, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:military_backpack_desert", "chance": 6, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:military_backpack_green", "chance": 6, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:military_backpack_black", "chance": 6, "min": 1, "max": 1 },
+		 { "item": "survivorsarsenal:chainsaw", "chance": 6, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:signal_flare", "chance": 8, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:katana", "chance": 5, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:c4", "chance": 5, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:land_mine", "chance": 5, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:br12_combat_pants", "chance": 6, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:br12_tactical_vest", "chance": 6, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:br12_visor_helmet", "chance": 5, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ]
+}

@@ -1,0 +1,13 @@
+// Compost colors for vc_gliders. You may add your own colors, change existing ones, or remove colors that aren't needed.
+copper_upgrade, #d76440
+nether_upgrade, #513a3e
+paraglider_diamond, #62d3b2
+paraglider_gold, #f5bf46
+paraglider_iron, #bcb2a0
+paraglider_netherite, #7c6558
+paraglider_wood, #b55b30
+reinforced_paper, #d9af7c
+reinforced_paper_diamond, #a4dab8
+reinforced_paper_gold, #ffc358
+reinforced_paper_iron, #c8b298
+reinforced_paper_netherite, #9b7964

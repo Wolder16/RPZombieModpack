@@ -1,0 +1,4 @@
+// Compost colors for rotted. You may add your own colors, change existing ones, or remove colors that aren't needed.
+flusk_viscera, #654139
+rotten_brain, #1e1b15
+visceric_knife, #5f4741

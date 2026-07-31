@@ -1,0 +1,46 @@
+{
+  "_info": "=== Survivor's Arsenal Crate Configuration ===",
+  "_description": "Edit this file to customize loot.",
+  "_min_max_info": "min_items and max_items define how many items the crate generates.",
+  "_chance_info": "chance is percentage (0-100). Example: 50 = 50% chance.",
+  "_stack_info": "min and max define stack size for the item.",
+  "_nbt_info": "nbt is optional. Use Minecraft NBT format like /give command.",
+  "_nbt_example": "{GunCurrentAmmoCount:30,GunFireMode:\"AUTO\",HasBulletInBarrel:1b}",
+                  "common": [
+                    { "item": "minecraft:arrow", "chance": 40, "min": 4, "max": 12 },
+
+                    { "item": "tacz:ammo", "chance": 65, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:9mm\"}" },
+                    { "item": "tacz:ammo", "chance": 60, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:45acp\"}" },
+                    { "item": "tacz:ammo", "chance": 60, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:556x45\"}" },
+                    { "item": "tacz:ammo", "chance": 55, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:762x39\"}" },
+
+                    { "item": "tacz:ammo", "chance": 50, "min": 5, "max": 24, "nbt": "{AmmoId:\"tacz:357mag\"}" },
+                    { "item": "tacz:ammo", "chance": 50, "min": 5, "max": 24, "nbt": "{AmmoId:\"tacz:50ae\"}" },
+
+                    { "item": "tacz:ammo", "chance": 45, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:57x28\"}" },
+                    { "item": "tacz:ammo", "chance": 45, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:545x39\"}" }
+                  ],
+
+                  "uncommon": [
+                    { "item": "tacz:ammo", "chance": 40, "min": 5, "max": 24, "nbt": "{AmmoId:\"tacz:308\"}" },
+                    { "item": "tacz:ammo", "chance": 35, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:762x54\"}" },
+                    { "item": "tacz:ammo", "chance": 35, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:762x25\"}" },
+
+                    { "item": "tacz:ammo", "chance": 30, "min": 5, "max": 18, "nbt": "{AmmoId:\"tacz:12g\"}" },
+                    { "item": "tacz:ammo", "chance": 30, "min": 5, "max": 18, "nbt": "{AmmoId:\"tacz:30_06\"}" },
+
+                    { "item": "tacz:ammo", "chance": 25, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:58x42\"}" },
+                    { "item": "tacz:ammo", "chance": 20, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:46x30\"}" },
+
+                    { "item": "tacz:ammo", "chance": 18, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:68x51fury\"}" },
+                    { "item": "tacz:ammo", "chance": 15, "min": 5, "max": 24, "nbt": "{AmmoId:\"tacz:45_70\"}" },
+
+                    { "item": "tacz:ammo", "chance": 10, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:338\"}" },
+                    { "item": "tacz:ammo", "chance": 8, "min": 5, "max": 30, "nbt": "{AmmoId:\"tacz:50bmg\"}" },
+                    { "item": "tacz:ammo", "chance": 5, "min": 2, "max": 6, "nbt": "{AmmoId:\"tacz:40mm\"}" }
+                  ],
+
+                  "rare": [],
+                  "ultra_rare": []
+                }
+

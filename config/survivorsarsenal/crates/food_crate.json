@@ -1,0 +1,67 @@
+{
+  "_info": "=== Survivor's Arsenal Crate Configuration ===",
+  "_description": "Edit this file to customize loot.",
+  "_min_max_info": "min_items and max_items define how many items the crate generates.",
+  "_chance_info": "chance is percentage (0-100). Example: 50 = 50% chance.",
+  "_stack_info": "min and max define stack size for the item.",
+  "_nbt_info": "nbt is optional. Use Minecraft NBT format like /give command.",
+  "_nbt_example": "{GunCurrentAmmoCount:30,GunFireMode:\"AUTO\",HasBulletInBarrel:1b}",
+  "min_items": 5,
+  "max_items": 9,
+
+  "common": [
+    { "item": "minecraft:apple", "chance": 60, "min": 1, "max": 3 },
+    { "item": "minecraft:bread", "chance": 60, "min": 1, "max": 3 },
+    { "item": "minecraft:carrot", "chance": 55, "min": 1, "max": 4 },
+    { "item": "minecraft:potato", "chance": 55, "min": 1, "max": 4 },
+
+    { "item": "survivorsarsenal:banana", "chance": 55, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:orange", "chance": 55, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:mango", "chance": 55, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:pear", "chance": 55, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:pineapple", "chance": 50, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:water_bottle", "chance": 60, "min": 1, "max": 3 },
+
+    { "item": "survivorsarsenal:cheese_bread", "chance": 55, "min": 1, "max": 4 },
+    { "item": "survivorsarsenal:chocolate_bar", "chance": 55, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:smirkers_bar", "chance": 55, "min": 1, "max": 3 }
+  ],
+
+  "uncommon": [
+    { "item": "survivorsarsenal:canned_beans_closed", "chance": 40, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:canned_corn_closed", "chance": 40, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:canned_carrots_closed", "chance": 40, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:canned_chili_closed", "chance": 40, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:canned_fruit_closed", "chance": 40, "min": 1, "max": 3 },
+
+    { "item": "minecraft:cooked_beef", "chance": 35, "min": 1, "max": 2 },
+    { "item": "minecraft:cooked_porkchop", "chance": 35, "min": 1, "max": 2 },
+    { "item": "minecraft:cooked_chicken", "chance": 35, "min": 1, "max": 2 },
+    { "item": "minecraft:cooked_mutton", "chance": 35, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:coxinha", "chance": 35, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:cheese_pastel", "chance": 35, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:meat_pastel", "chance": 35, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:wind_pastel", "chance": 35, "min": 1, "max": 2 },
+
+  ],
+
+  "rare": [
+    { "item": "survivorsarsenal:pizza", "chance": 20, "min": 1, "max": 2 },
+    { "item": "minecraft:cake", "chance": 15, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:milk", "chance": 20, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:pineapple_juice", "chance": 20, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:peach_juice", "chance": 20, "min": 1, "max": 2 },
+
+    { "item": "minecraft:golden_carrot", "chance": 10, "min": 1, "max": 2 }
+  ],
+
+  "ultra_rare": [
+    { "item": "minecraft:golden_apple", "chance": 5, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:pizza_box", "chance": 6, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ]
+}

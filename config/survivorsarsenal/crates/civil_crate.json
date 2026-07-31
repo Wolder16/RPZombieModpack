@@ -1,0 +1,120 @@
+{
+  "_info": "=== Survivor's Arsenal Crate Configuration ===",
+  "_description": "Edit this file to customize loot.",
+  "_min_max_info": "min_items and max_items define how many items the crate generates.",
+  "_chance_info": "chance is percentage (0-100). Example: 50 = 50% chance.",
+  "_stack_info": "min and max define stack size for the item.",
+  "_nbt_info": "nbt is optional. Use Minecraft NBT format like /give command.",
+  "_nbt_example": "{GunCurrentAmmoCount:30,GunFireMode:\"AUTO\",HasBulletInBarrel:1b}",
+  "min_items": 5,
+  "max_items": 8,
+
+  "common": [
+    { "item": "survivorsarsenal:cloth", "chance": 55, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:rope", "chance": 50, "min": 1, "max": 4 },
+    { "item": "survivorsarsenal:cents", "chance": 55, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:handle", "chance": 45, "min": 1, "max": 6 },
+
+    { "item": "survivorsarsenal:guarana_soda", "chance": 45, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:potato_chips_bag", "chance": 40, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:sour_cream_chips_bag", "chance": 40, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:chocolate_bar", "chance": 50, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:smirkers_bar", "chance": 45, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:dirty_rags", "chance": 60, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:rags", "chance": 60, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:scrap_nugget", "chance": 65, "min": 1, "max": 8 },
+
+    { "item": "survivorsarsenal:cooking_magazine", "chance": 40, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:survival_guide", "chance": 35, "min": 1, "max": 2 },
+
+    { "item": "minecraft:leather", "chance": 50, "min": 1, "max": 4 },
+    { "item": "minecraft:cobweb", "chance": 45, "min": 1, "max": 4 },
+    { "item": "minecraft:string", "chance": 50, "min": 1, "max": 4 },
+
+    { "item": "survivorsarsenal:empty_can", "chance": 60, "min": 1, "max": 7 },
+    { "item": "survivorsarsenal:empty_glass_bottle", "chance": 60, "min": 1, "max": 8 },
+
+    { "item": "survivorsarsenal:can_opener", "chance": 30, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:plank", "chance": 35, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ],
+
+  "uncommon": [
+    { "item": "survivorsarsenal:golf_stick", "chance": 20, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:military_field_manual", "chance": 25, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:mechanics_magazine", "chance": 25, "min": 1, "max": 2 },
+
+    { "item": "survivorsarsenal:battery", "chance": 35, "min": 1, "max": 4 },
+    { "item": "survivorsarsenal:bandage", "chance": 35, "min": 1, "max": 4 },
+
+    { "item": "survivorsarsenal:pepsi", "chance": 30, "min": 1, "max": 3 },
+    { "item": "survivorsarsenal:cola", "chance": 30, "min": 1, "max": 3 },
+
+    { "item": "survivorsarsenal:coffee", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:beer", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:canned_beef_closed", "chance": 30, "min": 1, "max": 2 },
+    { "item": "survivorsarsenal:canned_beans_closed", "chance": 35, "min": 1, "max": 3 },
+
+    { "item": "survivorsarsenal:matchbox", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:water_bottle", "chance": 40, "min": 1, "max": 5 },
+
+    { "item": "survivorsarsenal:damaged_camera", "chance": 18, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:classic_watch", "chance": 20, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:smartphone", "chance": 15, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:cardboard", "chance": 40, "min": 1, "max": 5 },
+    { "item": "survivorsarsenal:plastic_plate", "chance": 35, "min": 1, "max": 5 },
+
+    { "item": "survivorsarsenal:kitchen_knife", "chance": 18, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:wooden_spear", "chance": 18, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:money", "chance": 40, "min": 1, "max": 4 },
+
+    { "item": "survivorsarsenal:glue", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:duct_tape", "chance": 25, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:molotov", "chance": 15, "min": 1, "max": 5 },
+
+    { "item": "survivorsarsenal:duct_pipe", "chance": 30, "min": 1, "max": 4 },
+
+    { "item": "survivorsarsenal:trash_lid_shield", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:cardboard_shield", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:garbage_bag", "chance": 30, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:pipe", "chance": 18, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ],
+
+  "rare": [
+    { "item": "survivorsarsenal:backpack_small_blue", "chance": 15, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:backpack_small_black", "chance": 15, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:backpack_small_green", "chance": 15, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:backpack_small_pink", "chance": 15, "min": 1, "max": 1 },
+    { "item": "survivorsarsenal:leather_backpack", "chance": 12, "min": 1, "max": 1 },
+
+    { "item": "survivorsarsenal:stop_sign_shield", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:manhole_shield", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:pipe_wrench", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:baseball_bat", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:whiskey", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:vodka", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:wine", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:pizza_box", "chance": 10, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:screwdrive", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:crowbar", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:hammer", "chance": 12, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+
+    { "item": "survivorsarsenal:medicine_pill", "chance": 18, "min": 1, "max": 3 }
+  ],
+
+  "ultra_rare": [
+    { "item": "survivorsarsenal:metal_baseball_bat", "chance": 5, "min": 1, "max": 1, "nbt": "{Damage:0}" },
+    { "item": "survivorsarsenal:cleaver", "chance": 5, "min": 1, "max": 1, "nbt": "{Damage:0}" }
+  ]
+}

@@ -1,0 +1,102 @@
+
+[origins]
+
+	[origins."origins-classes:beastmaster"]
+		"origins-classes:tamed_animal_boost" = true
+		"origins-classes:tamed_potion_diffusal" = true
+		enabled = false
+
+	[origins."origins-classes:explorer"]
+		"origins-classes:no_sprint_exhaustion" = true
+		"origins-classes:explorer_kit" = true
+		enabled = true
+
+	[origins."origins-classes:archer"]
+		"origins-classes:no_projectile_divergence" = true
+		"origins-classes:less_bow_slowdown" = true
+		enabled = false
+
+	[origins."origins-classes:farmer"]
+		"origins-classes:better_bone_meal" = true
+		enabled = true
+		"origins-classes:more_crop_drops" = true
+
+	[origins."origins-classes:cook"]
+		"origins-classes:more_smoker_xp" = true
+		"origins-classes:better_crafted_food" = true
+		enabled = true
+
+	[origins."origins-classes:miner"]
+		"origins-classes:no_mining_exhaustion" = true
+		"origins-classes:more_stone_break_speed" = true
+		enabled = true
+
+	[origins."origins-classes:warrior"]
+		"origins-classes:less_shield_slowdown" = true
+		enabled = false
+		"origins-classes:more_attack_damage" = true
+
+	[origins."origins:arachnid"]
+		enabled = false
+
+	[origins."origins-classes:blacksmith"]
+		"origins-classes:quality_equipment" = true
+		enabled = true
+		"origins-classes:efficient_repairs" = true
+
+	[origins."origins:enderian"]
+		enabled = false
+
+	[origins."origins:feline"]
+		enabled = false
+
+	[origins."origins:human"]
+		enabled = true
+
+	[origins."origins-classes:cleric"]
+		"origins-classes:potion_bonus" = true
+		enabled = false
+		"origins-classes:better_enchanting" = true
+
+	[origins."origins-classes:rogue"]
+		"origins-classes:stealth" = true
+		"origins-classes:sneaky" = true
+		"origins-classes:stealth_core" = true
+		enabled = true
+
+	[origins."origins-classes:nitwit"]
+		enabled = true
+
+	[origins."origins:shulk"]
+		enabled = true
+
+	[origins."origins:merling"]
+		enabled = true
+
+	[origins."origins-classes:merchant"]
+		"origins-classes:rare_wandering_loot" = true
+		enabled = true
+		"origins-classes:trade_availability" = true
+
+	[origins."origins-classes:rancher"]
+		"origins-classes:twin_breeding" = true
+		"origins-classes:more_animal_loot" = true
+		enabled = true
+
+	[origins."origins:phantom"]
+		enabled = false
+
+	[origins."origins:blazeborn"]
+		enabled = false
+
+	[origins."origins:elytrian"]
+		enabled = false
+
+	[origins."origins-classes:lumberjack"]
+		"origins-classes:tree_felling" = true
+		enabled = true
+		"origins-classes:more_planks_from_logs" = true
+
+	[origins."origins:avian"]
+		enabled = false
+
