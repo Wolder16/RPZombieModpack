@@ -1,0 +1,67 @@
+{
+  // -----------------------------------------------------------
+  //              Item Obliterator — RP-сервер, 1.20.1
+  // -----------------------------------------------------------
+  // Положить в: config/item_obliterator.json5
+  //
+  // Правила:
+  //   - Запись, начинающаяся с "!", трактуется как regex.
+  //     Пример: "!minecraft:.*_sword" — отключит все мечи.
+  //   - blacklisted_items: предмет полностью недоступен
+  //     (исчезает из инвентаря, скрыт в REI, рецепты отключены).
+  //   - only_disable_recipes: предмет остаётся в игре (лут, админ-выдача),
+  //     но его нельзя скрафтить.
+  // -----------------------------------------------------------
+  "configVersion": 2,
+
+  "blacklisted_items": [
+    // ===== Креатив / отладка / админ-абуз =====
+    "minecraft:command_block",
+    "minecraft:chain_command_block",
+    "minecraft:repeating_command_block",
+    "minecraft:command_block_minecart",
+    "minecraft:structure_block",
+    "minecraft:structure_void",
+    "minecraft:jigsaw",
+    "minecraft:barrier",
+    "minecraft:light",
+    "minecraft:debug_stick",
+    "minecraft:knowledge_book",
+    "minecraft:bedrock",
+    "minecraft:reinforced_deepslate",
+    "minecraft:spawner",
+    "!minecraft:.*_spawn_egg",
+
+    // ===== ОП-предметы (жёсткий сурвайвал) =====
+    "minecraft:enchanted_golden_apple",
+    "minecraft:elytra",            // полёты ломают РП; для передвижения по воздуху есть Gliders
+    "minecraft:end_crystal",       // гриферский взрыв
+    "minecraft:ender_chest",       // РП-сервер: баним полностью, чтобы не абузили скрытые сейфы
+
+    // ===== Порталы (дублируем AntiPortals для надёжности) =====
+    "minecraft:end_portal_frame",
+
+    // ===== TACZ: креативные предметы =====
+    "tacz:creative_ammo_box",
+
+    // ===== Запрещенные верстаки из Immersive Vehicles (MTS) =====
+    "mts:mts.custombench",
+    "mts:mts.decorbench",
+    "mts:mts.gunbench",
+
+    // ===== Ex Deorum: Запрещенный контент =====
+    "exdeorum:witch_water_bucket",
+    "exdeorum:porcelain_witch_water_bucket",
+    "exdeorum:end_cake"
+
+    // ===== РЕШЕНО: НЕ баним (карта ограничена WorldEdit, эндермены выкл. в ZAC) =====
+    // "minecraft:totem_of_undying",
+    // "minecraft:ender_pearl",
+    // "minecraft:shulker_box"
+  ],
+
+  "only_disable_recipes": [
+    // Крафтить нельзя, но может выпасть из лута / аирдропа:
+    "minecraft:golden_apple"
+  ]
+}

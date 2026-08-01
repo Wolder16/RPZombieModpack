@@ -1,0 +1,6 @@
+{
+  "origin.origins-classes.mechanic.name": "Автомеханик",
+  "origin.origins-classes.mechanic.description": "Специалист по ремонту и сборке транспорта. Может создавать автомобили и запчасти для них",
+  "power.origins-classes.mechanic_craft.name": "Инженерное дело",
+  "power.origins-classes.mechanic_craft.description": "Позволяет использовать верстаки автомеханика"
+}

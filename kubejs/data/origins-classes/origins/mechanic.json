@@ -1,0 +1,9 @@
+{
+  "name": "Автомеханик",
+  "description": "Специалист по ремонту и сборке транспорта. Может создавать автомобили и запчасти для них",
+  "icon": "mts:wrench",
+  "impact": 1,
+  "powers": [
+    "origins-classes:mechanic_craft"
+  ]
+}
